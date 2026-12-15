@@ -23,10 +23,16 @@ I led a team building a CanSat that collected sensor readings and transmitted th
 **Machine learning** · Python, PyTorch, computer vision, FAISS and retrieval-augmented generation  
 **Applications** · Streamlit, React, TypeScript, SQL and Git
 
-<details>
-<summary><strong>Public repository index</strong> · includes prototypes, coursework and profile sources</summary>
+## Latest public projects
 
 <!-- projects:start -->
+
+- **[transferguard-hungary](https://github.com/Qaisar-baloch/transferguard-hungary)** · Offline transit transfer decisions
+- **[AstroVitals-PAK](https://github.com/Qaisar-baloch/AstroVitals-PAK)** · Simulated astronaut health telemetry
+- **[ADVANCED-RAG-BASED-AI-DOCUMENT-ASSISTANT](https://github.com/Qaisar-baloch/ADVANCED-RAG-BASED-AI-DOCUMENT-ASSISTANT)** · Multi-format document retrieval
+
+<details>
+<summary>All public repositories (21)</summary>
 
 - [The-Qualified-Path](https://github.com/Qaisar-baloch/The-Qualified-Path) · Web
 - [Pneumonia-Detector](https://github.com/Qaisar-baloch/Pneumonia-Detector) · AI / ML
@@ -50,6 +56,6 @@ I led a team building a CanSat that collected sensor readings and transmitted th
 - [AstroVitals-PAK](https://github.com/Qaisar-baloch/AstroVitals-PAK) · Web
 - [transferguard-hungary](https://github.com/Qaisar-baloch/transferguard-hungary) · Transport
 
-<!-- projects:end -->
-
 </details>
+
+<!-- projects:end -->
