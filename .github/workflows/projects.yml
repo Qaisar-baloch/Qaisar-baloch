@@ -1,0 +1,25 @@
+name: Refresh public project index
+on:
+  push:
+    branches: [main, portfolio/edge-2026]
+    paths: ['sync.mjs', '.github/workflows/projects.yml', 'README.md']
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node sync.mjs
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public repository index"
+            git push
+          fi
